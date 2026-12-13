@@ -1,100 +1,100 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"  Como visitante de Querencia
+  Quiero recorrer las secciones principales sin iniciar sesión
+  Para conocer a las mascotas y a las asociaciones","1957","El menú principal lleva a cada sección","","Sun Dec 13 03:58:46 UTC 2026","passed","Sun Dec 13 03:58:48 UTC 2026","","Navegación pública","El menú principal lleva a cada sección",""
 "  Como persona que quiere adoptar o ayudar
   Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","1580","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sat Dec 12 05:13:28 UTC 2026","passed","Sat Dec 12 05:13:29 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
+  Para encontrar rápido a la mascota que busco","10094","El listado muestra publicaciones","","Sun Dec 13 03:58:08 UTC 2026","passed","Sun Dec 13 03:58:18 UTC 2026","","Búsqueda de mascotas","El listado muestra publicaciones",""
 "  Como responsable de Querencia
   Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1114","Las páginas privadas piden iniciar sesión","","Sat Dec 12 05:14:07 UTC 2026","passed","Sat Dec 12 05:14:08 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+  Para proteger los datos de las personas y las asociaciones","1532","El sitio publicado redirige de http a https","","Sun Dec 13 03:59:11 UTC 2026","passed","Sun Dec 13 03:59:12 UTC 2026","","Seguridad y acceso","El sitio publicado redirige de http a https",""
+"  Como responsable de Querencia
+  Quiero que las páginas privadas pidan iniciar sesión
+  Para proteger los datos de las personas y las asociaciones","1197","Las páginas privadas piden iniciar sesión","","Sun Dec 13 03:59:06 UTC 2026","passed","Sun Dec 13 03:59:07 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
 "  Como visitante de Querencia
   Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","1654","El menú principal lleva a cada sección","","Sat Dec 12 05:13:46 UTC 2026","passed","Sat Dec 12 05:13:48 UTC 2026","","Navegación pública","El menú principal lleva a cada sección",""
-"  Como responsable de Querencia
-  Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","829","robots.txt le pide a los buscadores no indexar la administración","","Sat Dec 12 05:14:12 UTC 2026","passed","Sat Dec 12 05:14:13 UTC 2026","","Seguridad y acceso","robots.txt le pide a los buscadores no indexar la administración",""
-"  Como visitante de Querencia
-  Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","1821","El menú principal lleva a cada sección","","Sat Dec 12 05:13:50 UTC 2026","passed","Sat Dec 12 05:13:52 UTC 2026","","Navegación pública","El menú principal lleva a cada sección",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1067","Las páginas no se desbordan hacia los costados","","Sat Dec 12 05:14:03 UTC 2026","passed","Sat Dec 12 05:14:04 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
-"  Como responsable de Querencia
-  Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1414","El sitio publicado redirige de http a https","","Sat Dec 12 05:14:14 UTC 2026","passed","Sat Dec 12 05:14:15 UTC 2026","","Seguridad y acceso","El sitio publicado redirige de http a https",""
+  Para conocer a las mascotas y a las asociaciones","1112","Una dirección inexistente muestra la página de error de Querencia","","Sun Dec 13 03:58:51 UTC 2026","passed","Sun Dec 13 03:58:52 UTC 2026","","Navegación pública","Una dirección inexistente muestra la página de error de Querencia",""
 "  Como persona que quiere adoptar o ayudar
   Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","16089","El listado muestra publicaciones","","Sat Dec 12 05:13:07 UTC 2026","passed","Sat Dec 12 05:13:23 UTC 2026","","Búsqueda de mascotas","El listado muestra publicaciones",""
-"  Como responsable de Querencia
-  Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1114","Las páginas privadas piden iniciar sesión","","Sat Dec 12 05:14:05 UTC 2026","passed","Sat Dec 12 05:14:07 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
-"  Como responsable de Querencia
-  Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","837","sitemap.xml lista las páginas públicas","","Sat Dec 12 05:14:13 UTC 2026","passed","Sat Dec 12 05:14:14 UTC 2026","","Seguridad y acceso","sitemap.xml lista las páginas públicas",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","2103","El menú se abre con el botón de hamburguesa","","Sat Dec 12 05:13:56 UTC 2026","passed","Sat Dec 12 05:13:58 UTC 2026","","Uso desde el celular","El menú se abre con el botón de hamburguesa",""
-"  Como responsable de Querencia
-  Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1079","Las páginas privadas piden iniciar sesión","","Sat Dec 12 05:14:11 UTC 2026","passed","Sat Dec 12 05:14:12 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+  Para encontrar rápido a la mascota que busco","1617","Abrir una publicación muestra su ficha completa","","Sun Dec 13 03:58:27 UTC 2026","passed","Sun Dec 13 03:58:28 UTC 2026","","Búsqueda de mascotas","Abrir una publicación muestra su ficha completa",""
+"  Como persona que quiere adoptar o ayudar
+  Quiero filtrar las publicaciones
+  Para encontrar rápido a la mascota que busco","1781","Buscar un nombre que no existe muestra el aviso sin resultados","","Sun Dec 13 03:58:25 UTC 2026","passed","Sun Dec 13 03:58:27 UTC 2026","","Búsqueda de mascotas","Buscar un nombre que no existe muestra el aviso sin resultados",""
+"  Como persona que quiere adoptar o ayudar
+  Quiero filtrar las publicaciones
+  Para encontrar rápido a la mascota que busco","1497","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sun Dec 13 03:58:23 UTC 2026","passed","Sun Dec 13 03:58:25 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
 "  Como visitante de Querencia
   Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","1940","El menú principal lleva a cada sección","","Sat Dec 12 05:13:48 UTC 2026","passed","Sat Dec 12 05:13:50 UTC 2026","","Navegación pública","El menú principal lleva a cada sección",""
+  Para conocer a las mascotas y a las asociaciones","1661","Las páginas legales están disponibles desde el pie","","Sun Dec 13 03:58:48 UTC 2026","passed","Sun Dec 13 03:58:49 UTC 2026","","Navegación pública","Las páginas legales están disponibles desde el pie",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1414","Las páginas no se desbordan hacia los costados","","Sun Dec 13 03:58:54 UTC 2026","passed","Sun Dec 13 03:58:55 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
+"  Como visitante de Querencia
+  Quiero recorrer las secciones principales sin iniciar sesión
+  Para conocer a las mascotas y a las asociaciones","1619","El menú principal lleva a cada sección","","Sun Dec 13 03:58:42 UTC 2026","passed","Sun Dec 13 03:58:44 UTC 2026","","Navegación pública","El menú principal lleva a cada sección",""
+"  Como visitante de Querencia
+  Quiero recorrer las secciones principales sin iniciar sesión
+  Para conocer a las mascotas y a las asociaciones","1714","La página de inicio carga con la portada y las mascotas recientes","","Sun Dec 13 03:58:40 UTC 2026","passed","Sun Dec 13 03:58:42 UTC 2026","","Navegación pública","La página de inicio carga con la portada y las mascotas recientes",""
+"  Como responsable de Querencia
+  Quiero que las páginas privadas pidan iniciar sesión
+  Para proteger los datos de las personas y las asociaciones","902","sitemap.xml lista las páginas públicas","","Sun Dec 13 03:59:10 UTC 2026","passed","Sun Dec 13 03:59:11 UTC 2026","","Seguridad y acceso","sitemap.xml lista las páginas públicas",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1515","El menú se abre con el botón de hamburguesa","","Sun Dec 13 03:58:52 UTC 2026","passed","Sun Dec 13 03:58:54 UTC 2026","","Uso desde el celular","El menú se abre con el botón de hamburguesa",""
 "  Como usuario registrado
   Quiero ingresar con mi correo y contraseña
-  Para publicar, postularme y seguir mis adopciones","6103","La cuenta de prueba inicia y cierra sesión","","Sat Dec 12 05:13:39 UTC 2026","passed","Sat Dec 12 05:13:45 UTC 2026","","Inicio de sesión","La cuenta de prueba inicia y cierra sesión",""
-"  Como visitante de Querencia
-  Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","1465","La página de inicio carga con la portada y las mascotas recientes","","Sat Dec 12 05:13:45 UTC 2026","passed","Sat Dec 12 05:13:46 UTC 2026","","Navegación pública","La página de inicio carga con la portada y las mascotas recientes",""
-"  Como responsable de Querencia
-  Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1129","Las páginas privadas piden iniciar sesión","","Sat Dec 12 05:14:10 UTC 2026","passed","Sat Dec 12 05:14:11 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1071","Las páginas no se desbordan hacia los costados","","Sat Dec 12 05:14:01 UTC 2026","passed","Sat Dec 12 05:14:02 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1051","Las páginas no se desbordan hacia los costados","","Sat Dec 12 05:14:00 UTC 2026","passed","Sat Dec 12 05:14:01 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
-"  Como persona que quiere adoptar o ayudar
-  Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","1572","Abrir una publicación muestra su ficha completa","","Sat Dec 12 05:13:31 UTC 2026","passed","Sat Dec 12 05:13:33 UTC 2026","","Búsqueda de mascotas","Abrir una publicación muestra su ficha completa",""
+  Para publicar, postularme y seguir mis adopciones","1133","El formulario de ingreso muestra sus campos","","Sun Dec 13 03:58:28 UTC 2026","passed","Sun Dec 13 03:58:29 UTC 2026","","Inicio de sesión","El formulario de ingreso muestra sus campos",""
 "  Como usuario registrado
   Quiero ingresar con mi correo y contraseña
-  Para publicar, postularme y seguir mis adopciones","1135","El formulario de ingreso muestra sus campos","","Sat Dec 12 05:13:33 UTC 2026","passed","Sat Dec 12 05:13:34 UTC 2026","","Inicio de sesión","El formulario de ingreso muestra sus campos",""
-"  Como visitante de Querencia
-  Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","995","Una dirección inexistente muestra la página de error de Querencia","","Sat Dec 12 05:13:55 UTC 2026","passed","Sat Dec 12 05:13:56 UTC 2026","","Navegación pública","Una dirección inexistente muestra la página de error de Querencia",""
-"  Como persona que quiere adoptar o ayudar
-  Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","1733","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sat Dec 12 05:13:23 UTC 2026","passed","Sat Dec 12 05:13:24 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
-"  Como persona que quiere adoptar o ayudar
-  Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","1657","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sat Dec 12 05:13:26 UTC 2026","passed","Sat Dec 12 05:13:28 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
-"  Como persona que quiere adoptar o ayudar
-  Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","1547","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sat Dec 12 05:13:24 UTC 2026","passed","Sat Dec 12 05:13:26 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
+  Para publicar, postularme y seguir mis adopciones","6083","La cuenta de prueba inicia y cierra sesión","","Sun Dec 13 03:58:34 UTC 2026","passed","Sun Dec 13 03:58:40 UTC 2026","","Inicio de sesión","La cuenta de prueba inicia y cierra sesión",""
 "  Como responsable de Querencia
   Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1115","Las páginas privadas piden iniciar sesión","","Sat Dec 12 05:14:08 UTC 2026","passed","Sat Dec 12 05:14:09 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+  Para proteger los datos de las personas y las asociaciones","1465","Las páginas privadas piden iniciar sesión","","Sun Dec 13 03:59:05 UTC 2026","passed","Sun Dec 13 03:59:06 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+"  Como responsable de Querencia
+  Quiero que las páginas privadas pidan iniciar sesión
+  Para proteger los datos de las personas y las asociaciones","1161","Las páginas privadas piden iniciar sesión","","Sun Dec 13 03:59:01 UTC 2026","passed","Sun Dec 13 03:59:02 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+"  Como responsable de Querencia
+  Quiero que las páginas privadas pidan iniciar sesión
+  Para proteger los datos de las personas y las asociaciones","1386","Las páginas privadas piden iniciar sesión","","Sun Dec 13 03:59:07 UTC 2026","passed","Sun Dec 13 03:59:09 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1268","Las páginas no se desbordan hacia los costados","","Sun Dec 13 03:58:57 UTC 2026","passed","Sun Dec 13 03:58:59 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1134","Las páginas no se desbordan hacia los costados","","Sun Dec 13 03:58:56 UTC 2026","passed","Sun Dec 13 03:58:57 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
+"  Como responsable de Querencia
+  Quiero que las páginas privadas pidan iniciar sesión
+  Para proteger los datos de las personas y las asociaciones","866","robots.txt le pide a los buscadores no indexar la administración","","Sun Dec 13 03:59:09 UTC 2026","passed","Sun Dec 13 03:59:10 UTC 2026","","Seguridad y acceso","robots.txt le pide a los buscadores no indexar la administración",""
+"  Como visitante de Querencia
+  Quiero recorrer las secciones principales sin iniciar sesión
+  Para conocer a las mascotas y a las asociaciones","1741","Las páginas legales están disponibles desde el pie","","Sun Dec 13 03:58:49 UTC 2026","passed","Sun Dec 13 03:58:51 UTC 2026","","Navegación pública","Las páginas legales están disponibles desde el pie",""
 "  Como usuario registrado
   Quiero ingresar con mi correo y contraseña
-  Para publicar, postularme y seguir mis adopciones","4780","Con credenciales incorrectas se muestra un error","","Sat Dec 12 05:13:34 UTC 2026","passed","Sat Dec 12 05:13:39 UTC 2026","","Inicio de sesión","Con credenciales incorrectas se muestra un error",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1425","Las páginas no se desbordan hacia los costados","","Sat Dec 12 05:13:58 UTC 2026","passed","Sat Dec 12 05:14:00 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
-"  Como visitante de Querencia
-  Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","1855","Las páginas legales están disponibles desde el pie","","Sat Dec 12 05:13:53 UTC 2026","passed","Sat Dec 12 05:13:55 UTC 2026","","Navegación pública","Las páginas legales están disponibles desde el pie",""
-"  Como persona que quiere adoptar o ayudar
-  Quiero filtrar las publicaciones
-  Para encontrar rápido a la mascota que busco","1817","Buscar un nombre que no existe muestra el aviso sin resultados","","Sat Dec 12 05:13:29 UTC 2026","passed","Sat Dec 12 05:13:31 UTC 2026","","Búsqueda de mascotas","Buscar un nombre que no existe muestra el aviso sin resultados",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1475","La ficha de una mascota se ve completa en el celular","","Sat Dec 12 05:14:04 UTC 2026","passed","Sat Dec 12 05:14:05 UTC 2026","","Uso desde el celular","La ficha de una mascota se ve completa en el celular",""
-"  Como visitante de Querencia
-  Quiero recorrer las secciones principales sin iniciar sesión
-  Para conocer a las mascotas y a las asociaciones","1774","Las páginas legales están disponibles desde el pie","","Sat Dec 12 05:13:52 UTC 2026","passed","Sat Dec 12 05:13:53 UTC 2026","","Navegación pública","Las páginas legales están disponibles desde el pie",""
-"  Como persona que entra desde el celular (la mayoría de las visitas)
-  Quiero que Querencia se adapte a la pantalla
-  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","989","Las páginas no se desbordan hacia los costados","","Sat Dec 12 05:14:02 UTC 2026","passed","Sat Dec 12 05:14:03 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
+  Para publicar, postularme y seguir mis adopciones","4828","Con credenciales incorrectas se muestra un error","","Sun Dec 13 03:58:29 UTC 2026","passed","Sun Dec 13 03:58:34 UTC 2026","","Inicio de sesión","Con credenciales incorrectas se muestra un error",""
 "  Como responsable de Querencia
   Quiero que las páginas privadas pidan iniciar sesión
-  Para proteger los datos de las personas y las asociaciones","1049","Las páginas privadas piden iniciar sesión","","Sat Dec 12 05:14:09 UTC 2026","passed","Sat Dec 12 05:14:10 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+  Para proteger los datos de las personas y las asociaciones","1085","Las páginas privadas piden iniciar sesión","","Sun Dec 13 03:59:02 UTC 2026","passed","Sun Dec 13 03:59:03 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+"  Como persona que quiere adoptar o ayudar
+  Quiero filtrar las publicaciones
+  Para encontrar rápido a la mascota que busco","1576","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sun Dec 13 03:58:22 UTC 2026","passed","Sun Dec 13 03:58:23 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
+"  Como persona que quiere adoptar o ayudar
+  Quiero filtrar las publicaciones
+  Para encontrar rápido a la mascota que busco","1490","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sun Dec 13 03:58:20 UTC 2026","passed","Sun Dec 13 03:58:22 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
+"  Como visitante de Querencia
+  Quiero recorrer las secciones principales sin iniciar sesión
+  Para conocer a las mascotas y a las asociaciones","1954","El menú principal lleva a cada sección","","Sun Dec 13 03:58:44 UTC 2026","passed","Sun Dec 13 03:58:46 UTC 2026","","Navegación pública","El menú principal lleva a cada sección",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1115","Las páginas no se desbordan hacia los costados","","Sun Dec 13 03:58:59 UTC 2026","passed","Sun Dec 13 03:59:00 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1469","La ficha de una mascota se ve completa en el celular","","Sun Dec 13 03:59:00 UTC 2026","passed","Sun Dec 13 03:59:01 UTC 2026","","Uso desde el celular","La ficha de una mascota se ve completa en el celular",""
+"  Como responsable de Querencia
+  Quiero que las páginas privadas pidan iniciar sesión
+  Para proteger los datos de las personas y las asociaciones","1331","Las páginas privadas piden iniciar sesión","","Sun Dec 13 03:59:03 UTC 2026","passed","Sun Dec 13 03:59:05 UTC 2026","","Seguridad y acceso","Las páginas privadas piden iniciar sesión",""
+"  Como persona que quiere adoptar o ayudar
+  Quiero filtrar las publicaciones
+  Para encontrar rápido a la mascota que busco","2191","Filtrar por tipo muestra solo publicaciones de ese tipo","","Sun Dec 13 03:58:18 UTC 2026","passed","Sun Dec 13 03:58:20 UTC 2026","","Búsqueda de mascotas","Filtrar por tipo muestra solo publicaciones de ese tipo",""
+"  Como persona que entra desde el celular (la mayoría de las visitas)
+  Quiero que Querencia se adapte a la pantalla
+  Para poder navegar sin hacer zoom ni desplazarme hacia los costados","1141","Las páginas no se desbordan hacia los costados","","Sun Dec 13 03:58:55 UTC 2026","passed","Sun Dec 13 03:58:56 UTC 2026","","Uso desde el celular","Las páginas no se desbordan hacia los costados",""
